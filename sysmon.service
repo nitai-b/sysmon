@@ -1,0 +1,14 @@
+[Unit]
+Description=sysmon - system stats dashboard and API
+After=network-online.target
+
+[Service]
+ExecStart=%h/.local/bin/sysmon serve -addr 127.0.0.1:7070
+Restart=on-failure
+RestartSec=5
+# Light footprint: cap memory and keep it low priority.
+MemoryMax=64M
+Nice=10
+
+[Install]
+WantedBy=default.target
