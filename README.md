@@ -48,3 +48,7 @@ systemctl --user restart sysmon
 The kernel restricts this counter because precise power readings can, in theory, leak
 information about other programs' work (CVE-2020-8694). On a personal machine that's
 usually an acceptable trade-off.
+
+## License
+
+[MIT](LICENSE)
